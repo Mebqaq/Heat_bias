@@ -1,0 +1,5 @@
+schema_version = 1
+study_id = "heat_identification_v3"
+excluded_utc_days = ["2021-12-31"]
+reason = "Internal v1.0 intermediate record falls in the ECMWF documented time-placement issue and fails independent meteorological timing diagnostics; verified corrected source not available."
+policy = "mark_joint_observations_invalid_do_not_infer_a_time_shift"

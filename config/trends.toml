@@ -1,0 +1,11 @@
+schema_version = 1
+method = "annual_ols_bartlett_hac"
+hac_lags = 1
+small_sample_covariance_correction = true
+confidence_level = 0.95
+minimum_years = 20
+primary_utci_c = 35.0
+primary_temperature_c = 35.0
+primary_metrics = ["miss_fraction", "false_positive_rate", "disagreement_all_hours"]
+multiplicity_method = "holm"
+other_combinations = "exploratory_pointwise"

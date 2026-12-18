@@ -1,0 +1,32 @@
+protocol_status = "fixed_threshold_pilot_in_progress"
+schema_version = 3
+study_id = "heat_identification_v3"
+start_year = 2006
+end_year = 2025
+utc_offset_hours = 8
+utci_targets_c = [32.0, 35.0, 38.0]
+temperature_thresholds_c = [32.0, 35.0, 38.0]
+primary_utci_c = 35.0
+primary_temperature_c = 35.0
+primary_disagreement_denominator = "all_jointly_valid_hours"
+minimum_annual_valid_fraction = 0.99
+minimum_city_area_coverage_fraction = 0.95
+equal_area_epsg = 6933
+thermal_units_when_missing = "K"
+
+[sources]
+grib_dir = "data/raw/era5_grib"
+thermal_zip_dir = "data/raw/era5_heat_zip"
+city_boundaries = "data/raw/boundaries/municipalities.shp"
+
+[runtime]
+cpu_limit = 2
+max_rss_gib = 2.0
+minimum_available_gib = 4.0
+cell_block_size = 64
+
+[scope]
+population_exposure = false
+warning_validation = false
+mechanism_attribution = "planned_separately_after_identification"
+lst_status = "pending_data_and_sampling_protocol"

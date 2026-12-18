@@ -1,0 +1,8 @@
+schema_version = 1
+block_days = 7
+primary_rule = "retain simultaneous hourly classification; aggregate within each Beijing calendar day"
+complete_day = "24 jointly valid hours; incomplete days retained in raw counts but excluded from daily flags and run statistics"
+day_runs = ["heat_occurrence_days", "all_heat_hours_missed_days"]
+censoring = "incomplete days split and censor runs; study edges censor; join calendar years"
+secondary_rule = "daily maximum UTCI versus daily maximum air temperature; maxima can be at different times"
+scope = "descriptive spatial and temporal structure; no new trend test or heatwave-duration threshold"

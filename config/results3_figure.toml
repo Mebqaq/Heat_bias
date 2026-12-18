@@ -1,0 +1,23 @@
+schema_version = 1
+focus_min_hours = 6
+focus_max_hours = 11
+display_spells_per_city = 64
+sampling_seed = 20261116
+sampling = "area-weighted systematic mid-quantiles sorted by duration, onset, grid; include the selected typical spell once"
+representative = "dominant capture class; observed spell nearest the weighted medians of duration, onset hour, UTCI peak, temperature peak and captured fraction, using summed absolute IQR-scaled deviations"
+representative_minimum_city_area_fraction = 0.01
+font = "Microsoft YaHei"
+language = "English"
+width_mm = 240.0
+height_mm = 200.0
+dpi = 400
+
+[[cases]]
+code = "440400"
+name = "Zhuhai"
+panel = "c"
+
+[[cases]]
+code = "330700"
+name = "Jinhua"
+panel = "d"

@@ -1,0 +1,11 @@
+schema_version = 1
+early_years = [2006, 2007, 2008, 2009, 2010]
+late_years = [2021, 2022, 2023, 2024, 2025]
+threshold_scope = "all nine fixed combinations; 35/35 primary"
+period_estimator = "mean of annual H/L/F/C shares within each fixed grid; equal year weights"
+decomposition = "symmetric midpoint of D=p*m+(1-p)*f; compute within grid before fixed-area aggregation"
+zero_target_policy = "retain undefined miss fractions as NaN; target appearance/disappearance missed-share change reported separately and included in frequency accounting; no inferred change in unobservable miss fraction"
+aggregation = "national fixed union areas; all 357 fixed eligible city overlap areas"
+comparison = "late five-year mean minus early five-year mean, percentage points; not slope attribution"
+inference = "descriptive exact accounting; no new p values or meteorological causal attribution"
+scope = "produce tables and findings first; retain current Results2 prose and all four figures"

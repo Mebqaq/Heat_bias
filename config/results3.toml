@@ -1,0 +1,11 @@
+schema_version = 1
+scope = "exploratory_temporal_structure_not_manuscript"
+block_hours = 168
+episode_utci_c = 35.0
+episode_temperature_c = 35.0
+episode_definition = "maximal_consecutive_jointly_valid_hours_with_utci_at_least_threshold"
+episode_censoring = "exclude_either_end_censored_from_complete_episode_summaries_retain_counts"
+clock = "Beijing_calendar_and_clock; annual_mean_solar_hour_fractional_rebin"
+solar_offset = "(longitude_east-120)/15_hours; no_equation_of_time"
+duration_bins_hours = [1, 2, 3, 6, 12, 24]
+inference = "descriptive; grid_spells_are_not_independent_weather_events"
